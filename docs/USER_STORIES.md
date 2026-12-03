@@ -22,6 +22,6 @@ _Nothing recorded yet._
 | ID | Date | Type | Status | Summary | Ref |
 |---|---|---|---|---|---|
 | STYT-T1 | 2026-11-30 | docs | closed | Start the permanent ticket log in the ticket database | — |
-| STYT-T2 | 2026-12-03 | chore | open | First commit: the generated docs/USER_STORIES.md, pushed to the empty origin before the workspace reset (MAT-T541) | — |
+| STYT-T2 | 2026-12-03 | chore | closed | First commit: the generated docs/USER_STORIES.md, pushed to the empty origin before the workspace reset (MAT-T541) | c875753 |
 | STYT-T3 | 2026-12-03 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
-| STYT-T4 | 2026-12-03 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
+| STYT-T4 | 2026-12-03 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
